@@ -1,4 +1,7 @@
-## Hi there 👋 
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Yusha Shahzad | Software Developer">
+</p>
+<br> 
 
 # Yusha Shahzad
 
