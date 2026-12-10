@@ -1,9 +1,9 @@
 <p align="center">
   <img src="./github-banner.png" width="100%" alt="Yusha Shahzad | Software Developer">
 </p>
-<br> 
+<br>
 
-# Yusha Shahzad
+# Greetings From Yusha Shahzad 👋
 
 **Software Developer | .NET Development | AI-Assisted Workflows**
 
@@ -60,6 +60,24 @@ Exploring AI-assisted coding, problem-solving, and development workflows.
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yushashahzad2008@gmail.com)
 
 ---
+
+<hr>
+
+<h2 align="center">GitHub Activity</h2>
+
+<p align="center">
+  <samp>
+    Consistent learning. Practical development. Continuous improvement.
+  </samp>
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=yushaXdev&theme=dark&hide_border=true&background=0B1020&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=9CA3AF"
+    width="65%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
 
 <p align="center">
   <i>Build with purpose. Learn without limits.</i>
